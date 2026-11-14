@@ -160,7 +160,7 @@ I am also curious about predictive world models, continual learning, and multi-a
 
 ## Teaching and Mentoring
 
-**Embodied Robotics**, Xiamen University — *Teaching Assistant, Fall 2026*  
+**Embodied Robotics**, Xiamen University — *Course Producer & Teaching Assistant, Fall 2026*  
 Contributing to hands-on laboratory design and technical instruction in robot control, imitation learning, and Vision-Language-Action models.
 
 ## Misc
