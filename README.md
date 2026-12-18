@@ -148,7 +148,7 @@ Recently, I have been particularly interested in learning from imperfect demonst
 
 <div class="research-item">
   <div class="research-image">
-    <img src="assets/img/research/pamae.png" alt="Residual RL project thumbnail">
+    <img src="assets/img/research/resrl.png" alt="Residual RL project thumbnail">
   </div>
   <div class="research-content">
     <p class="research-title">Residual Reinforcement Learning for Vision-Language-Action Policies</p>
