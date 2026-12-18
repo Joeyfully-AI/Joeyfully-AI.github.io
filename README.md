@@ -7,7 +7,9 @@ I am an undergraduate student in Artificial Intelligence at [Xiamen University](
 
 My research interests lie in robot learning, particularly imitation learning and robotic manipulation. I am interested in how robots learn from experience, what makes certain experiences valuable for learning, and how learned policies can behave reliably in the physical world.
 
-Recently, I have been particularly interested in learning from imperfect demonstrations, failure recovery, and long-horizon manipulation. I am also exploring how robots can learn to coordinate with others when multiple solutions are possible. I am currently open to research opportunities in robot learning and manipulation.
+Recently, I have been particularly interested in learning from imperfect demonstrations, failure recovery, and long-horizon manipulation. I am also exploring how robots can learn to coordinate with others when multiple solutions are possible. 
+
+I am currently **open to research opportunities** in robot learning and manipulation.
 
 
 ## News
@@ -138,7 +140,7 @@ Recently, I have been particularly interested in learning from imperfect demonst
   <div class="research-content">
     <p class="research-title">PAMAE: Phase-Aware-MoE Action Experts Towards Reliable Flow-Matching Vision-Language-Action Policies</p>
     <p class="research-authors"><strong>Jiayu Yang</strong>, Tao Yang, Xiang Chang, Fei Chao, Changjing Shang, Qiang Shen</p>
-    <p class="research-venue">IEEE International Conference on Systems, Man, and Cybernetics, 2026</p>
+    <p class="research-venue">IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2026</p>
     <p class="research-links">
       <a href="https://arxiv.org/abs/2606.27144">paper</a>
     </p>
@@ -155,7 +157,7 @@ Recently, I have been particularly interested in learning from imperfect demonst
     <p class="research-authors"><strong>Jiayu Yang</strong></p>
     <p class="research-venue">Independent Course Project</p>
     <p class="research-links">
-      <a href="https://huggingface.co/Joeyfully/smolvla_rlt_libero_10">huggingface</a>
+      <a href="https://huggingface.co/Joeyfully/smolvla_rlt_libero_10">model</a>
     </p>
     <p class="research-desc">I investigated whether a lightweight residual policy could improve a frozen vision-language-action model under limited computational resources.</p>
   </div>
@@ -178,7 +180,7 @@ More broadly, I am drawn to fundamental questions about learning itself, particu
 ## Teaching and Mentoring
 
 **Embodied Robotics**, Xiamen University — *Course Developer & Teaching Assistant, Fall 2026*  
-Designed and developed course slides about VLA models and hands-on robotics laboratories covering robot kinematics, imitation learning, and VLA models. Delivered technical instruction and developed evaluation protocols for robotic manipulation tasks.
+Developed lecture slides on vision-language-action models and designed hands-on laboratories covering robot kinematics, imitation learning, and VLA fine-tuning. Delivered technical instruction and established evaluation protocols for robotic manipulation tasks.
 
 **Course Materials** · [Lab 1: Inverse Kinematics](https://github.com/Joeyfully-AI/Embodied_Robotics_Experiment1_IK) · [Lab 2: Behavior Cloning](https://github.com/Joeyfully-AI/Embodied_Robotics_Experiment2_BC)
 
