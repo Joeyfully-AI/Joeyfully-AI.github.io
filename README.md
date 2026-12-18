@@ -177,7 +177,7 @@ Within robot learning and embodied AI, I am particularly interested in:
 
 More broadly, I am drawn to fundamental questions about learning itself, particularly how the value of experience changes with the learner and how intelligent systems can become better at learning from it.
 
-## Teaching and Mentoring
+## Mentoring and Services
 
 **Embodied Robotics**, Xiamen University — *Teaching Assistant, Fall 2026*  
 Developed lecture slides on vision-language-action models and designed hands-on laboratories covering robot kinematics, imitation learning, and VLA fine-tuning. Delivered technical instruction and established evaluation protocols for robotic manipulation tasks.
