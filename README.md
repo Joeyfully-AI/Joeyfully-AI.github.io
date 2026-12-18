@@ -179,6 +179,7 @@ More broadly, I am drawn to fundamental questions about learning itself, particu
 
 **Embodied Robotics**, Xiamen University — *Course Developer & Teaching Assistant, Fall 2026*  
 Designed and developed course slides about VLA models and hands-on robotics laboratories covering robot kinematics, imitation learning, and VLA models. Delivered technical instruction and developed evaluation protocols for robotic manipulation tasks.
+
 **Course Materials** · [Lab 1: Inverse Kinematics](https://github.com/Joeyfully-AI/Embodied_Robotics_Experiment1_IK) · [Lab 2: Behavior Cloning](https://github.com/Joeyfully-AI/Embodied_Robotics_Experiment2_BC)
 
 ## Misc
