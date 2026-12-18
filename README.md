@@ -3,11 +3,11 @@ layout: page
 title: About
 ---
 
-I am an undergraduate student in Artificial Intelligence at [Xiamen University](https://www.xmu.edu.cn/), advised by [Fei Chao](https://cogsci.xmu.edu.cn/info/1034/1249.htm).
+I am an undergraduate student in Artificial Intelligence at [Xiamen University](https://www.xmu.edu.cn/), advised by [Fei Chao](https://cogsci.xmu.edu.cn/info/1034/1249.htm). I expect to graduate in June 2027.
 
-I am broadly interested in robot learning and embodied AI. My research focuses on how pretrained robot policies can be steered, adapted, and improved through interaction, and how these capabilities can translate into reliable behavior in the physical world.
+My research interests lie in robot learning, particularly imitation learning and robotic manipulation. I am interested in how robots learn from experience, what makes certain experiences valuable for learning, and how learned policies can behave reliably in the physical world.
 
-In the long run, I hope to develop embodied agents that can not only acquire broad capabilities from large-scale pretraining, but also refine them through feedback and experience — adapting to new situations, recovering from failures, and continuing to improve after deployment.
+Recently, I have been particularly interested in learning from imperfect demonstrations, failure recovery, and long-horizon manipulation. I am also exploring how robots can learn to coordinate with others when multiple solutions are possible. I am currently open to research opportunities in robot learning and manipulation.
 
 
 ## News
@@ -15,6 +15,8 @@ In the long run, I hope to develop embodied agents that can not only acquire bro
 * **[Sep, 2026]** Joined the **Embodied Robotics** course at Xiamen University as a Teaching Assistant, contributing to hands-on laboratory design and technical instruction.
 
 * **[Jun, 2026]** **PhysReflect-VLA** was accepted to **IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)**.
+
+* **[Jun, 2026]** **PAMAE** was accepted to **IEEE International Conference on Systems, Man, and Cybernetics (SMC 2026)**.
 
 ## Selected Research
 
@@ -136,11 +138,26 @@ In the long run, I hope to develop embodied agents that can not only acquire bro
   <div class="research-content">
     <p class="research-title">PAMAE: Phase-Aware-MoE Action Experts Towards Reliable Flow-Matching Vision-Language-Action Policies</p>
     <p class="research-authors"><strong>Jiayu Yang</strong>, Tao Yang, Xiang Chang, Fei Chao, Changjing Shang, Qiang Shen</p>
-    <p class="research-venue">arXiv preprint</p>
+    <p class="research-venue">IEEE International Conference on Systems, Man, and Cybernetics, 2026</p>
     <p class="research-links">
       <a href="https://arxiv.org/abs/2606.27144">paper</a>
     </p>
     <p class="research-desc">PAMAE introduces phase-aware mixture-of-experts action generation for more reliable flow-matching VLA policies in multi-stage manipulation.</p>
+  </div>
+</div>
+
+<div class="research-item">
+  <div class="research-image">
+    <img src="assets/img/research/pamae.png" alt="Residual RL project thumbnail">
+  </div>
+  <div class="research-content">
+    <p class="research-title">Residual Reinforcement Learning for Vision-Language-Action Policies</p>
+    <p class="research-authors"><strong>Jiayu Yang</strong></p>
+    <p class="research-venue">Independent Course Project</p>
+    <p class="research-links">
+      <a href="https://huggingface.co/Joeyfully/smolvla_rlt_libero_10">huggingface</a>
+    </p>
+    <p class="research-desc">I investigated whether a lightweight residual policy could improve a frozen vision-language-action model under limited computational resources.</p>
   </div>
 </div>
 
@@ -150,18 +167,19 @@ In the long run, I hope to develop embodied agents that can not only acquire bro
 
 Within robot learning and embodied AI, I am particularly interested in:
 
-**Steering and post-training:** adapt and refine pretrained robot policies through reinforcement learning, feedback, and inference-time intervention, turning broad pretrained capabilities into controllable and effective behavior.
+**Learning from Demonstrations:** Human demonstrations often contain hesitation, mistakes, corrections, and alternative solutions. I am interested in understanding how the usefulness of these experiences depends on the learner, and how imitation learning algorithms can make better use of them.
 
-**Interactive robot learning:** enable robots to continue improving through experience, using interaction with the physical world to adapt to new tasks, environments, and failures.
+**Reliable Robotic Manipulation:** I study how robot policies can recognize execution failures, recover from unexpected situations, and maintain reliable behavior over long horizons. I am particularly interested in how recovery capabilities can emerge through learning.
 
-**Reliable long-horizon behavior:** develop robot policies that remain physically grounded and coherent over extended tasks, with the ability to detect errors, recover from failures, and adapt their behavior as execution unfolds.
+**Collaborative Robot Learning:** Many collaborative tasks admit multiple valid solutions. I am interested in how agents can develop compatible behaviors, adapt to unfamiliar partners, and coordinate their decisions under decentralized execution.
 
-I am also curious about predictive world models, continual learning, and multi-agent interaction as possible mechanisms for building more adaptive embodied agents.
+More broadly, I am drawn to fundamental questions about learning itself, particularly how the value of experience changes with the learner and how intelligent systems can become better at learning from it.
 
 ## Teaching and Mentoring
 
 **Embodied Robotics**, Xiamen University — *Course Developer & Teaching Assistant, Fall 2026*  
-Designed hands-on robotics laboratories and delivered technical instruction on robot control, imitation learning, and Vision-Language-Action models.
+Designed and developed course slides about VLA models and hands-on robotics laboratories covering robot kinematics, imitation learning, and VLA models. Delivered technical instruction and developed evaluation protocols for robotic manipulation tasks.
+**Course Materials** · [Lab 1: Inverse Kinematics](https://github.com/Joeyfully-AI/Embodied_Robotics_Experiment1_IK) · [Lab 2: Behavior Cloning](https://github.com/Joeyfully-AI/Embodied_Robotics_Experiment2_BC)
 
 ## Misc
 
